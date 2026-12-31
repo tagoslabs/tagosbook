@@ -1,0 +1,19 @@
+[Unit]
+Description=TagosBook battery JSON from power-board J16 into BAT0
+After=systemd-modules-load.service
+Before=upower.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/tagos_bat.py /dev/ttyS6
+ExecStop=/usr/local/sbin/tagos_pwr_stop.sh
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=15
+# POWEROFF if list-jobs has poweroff.target (GNOME immediate has no scheduled file).
+# OTA `systemctl stop` has no such job — SYS_EN stays. Reboot keeps SYS_EN (v42).
+# Also tagos-mcu-off.service WantedBy=poweroff.target (UART free after this unit stops).
+# /usr/lib/systemd/system-shutdown/tagos-pwr is last chance (UART often already dead).
+
+[Install]
+WantedBy=multi-user.target

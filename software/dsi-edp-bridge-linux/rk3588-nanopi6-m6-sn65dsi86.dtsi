@@ -1,0 +1,176 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * TagosBook: SN65DSI86 DSI->eDP bridge on NanoPi M6 DSI0 (CON22) -> BOE NE160WUM-N62.
+ * DRAFT, not yet tested on hardware (2026-10-06).
+ *
+ * How to use (FriendlyElec kernel-rockchip, branch nanopi6-v6.1.y):
+ *   1. Copy this file to arch/arm64/boot/dts/rockchip/.
+ *   2. In rk3588-nanopi6-rev0a.dts (NanoPi M6) comment out
+ *        #define ENABLE_MIPI_DSI1 1   and the two YX35 / dsi-sel #includes,
+ *      then add at the end:  #include "rk3588-nanopi6-m6-sn65dsi86.dtsi"
+ *      (DSI1 YX35 used vp2; we take vp2 for DSI0, so the small screen is off.)
+ *   3. Kernel config: CONFIG_DRM_TI_SN65DSI86=m, CONFIG_DRM_PANEL_EDP=m,
+ *      CONFIG_DRM_DP_AUX_BUS=y, CONFIG_BACKLIGHT_PWM=y.
+ *   4. Build dtb + modules, back up the SD card boot partition first.
+ *
+ * Board facts (hardware/dsi-edp-bridge spec, CON22 pinout):
+ *   I2C4_M3 (CON22 pins 5/6, 3.3 V on M6 side, LSF0204 to 1.8 V), bridge addr 0x2C (ADDR=GND)
+ *   GPIO3_D2 (CON22.12) BRIDGE_EN    -> U1 EN, 1.8 V, 10k pull-down
+ *   GPIO3_C0 (CON22.8)  LCD_VCC_EN   -> TPS22919 ON (panel 3.3 V); 12 V VLED follows LCD_VCC in hardware
+ *   GPIO3_C1 (CON22.14) BL_EN_1V8    -> SN74LVC2T45 -> panel BL_ENABLE (3.3 V)
+ *   GPIO3_D3 PWM10_M2   (CON22.10)   -> SN74LVC2T45 -> panel BL_PWM; N62 allows 200..2000 Hz only
+ *   REFCLK: on-board 27 MHz oscillator, straps GPIO[3:1]=011
+ *   eDP: 2 lanes HBR 2.7 Gbps, 1920x1200@60, 161.78 MHz (from EDID)
+ */
+
+/ {
+	tagos_edp_refclk: tagos-edp-refclk {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <27000000>;
+	};
+
+	/* Bridge rails come from on-board regulators fed by M6 5 V, always on. */
+	tagos_bridge_rails: tagos-bridge-rails {
+		compatible = "regulator-fixed";
+		regulator-name = "tagos_bridge_rails";
+		regulator-always-on;
+		regulator-boot-on;
+	};
+
+	tagos_lcd_vcc: tagos-lcd-vcc {
+		compatible = "regulator-fixed";
+		regulator-name = "tagos_lcd_vcc";
+		regulator-min-microvolt = <3300000>;
+		regulator-max-microvolt = <3300000>;
+		gpio = <&gpio3 RK_PC0 GPIO_ACTIVE_HIGH>;
+		enable-active-high;
+		startup-delay-us = <10000>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&tagos_lcd_vcc_en>;
+	};
+
+	tagos_backlight: tagos-backlight {
+		compatible = "pwm-backlight";
+		pwms = <&pwm10 0 1000000 0>;	/* 1 kHz, inside N62 200..2000 Hz */
+		enable-gpios = <&gpio3 RK_PC1 GPIO_ACTIVE_HIGH>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&tagos_bl_en>;
+		brightness-levels = <0 255>;
+		num-interpolated-steps = <255>;
+		default-brightness-level = <128>;
+	};
+};
+
+&pinctrl {
+	tagos-edp {
+		tagos_lcd_vcc_en: tagos-lcd-vcc-en {
+			rockchip,pins = <3 RK_PC0 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+		tagos_bl_en: tagos-bl-en {
+			rockchip,pins = <3 RK_PC1 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+		tagos_bridge_en: tagos-bridge-en {
+			rockchip,pins = <3 RK_PD2 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+	};
+};
+
+&pwm10 {
+	pinctrl-names = "active";
+	pinctrl-0 = <&pwm10m2_pins>;
+	status = "okay";
+};
+
+&i2c4 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&i2c4m3_xfer>;
+	clock-frequency = <100000>;
+	status = "okay";
+
+	tagos_bridge: bridge@2c {
+		compatible = "ti,sn65dsi86";
+		reg = <0x2c>;
+		enable-gpios = <&gpio3 RK_PD2 GPIO_ACTIVE_HIGH>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&tagos_bridge_en>;
+		vccio-supply = <&tagos_bridge_rails>;
+		vpll-supply = <&tagos_bridge_rails>;
+		vcca-supply = <&tagos_bridge_rails>;
+		vcc-supply = <&tagos_bridge_rails>;
+		clocks = <&tagos_edp_refclk>;
+		clock-names = "refclk";
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port@0 {
+				reg = <0>;
+				tagos_bridge_in: endpoint {
+					remote-endpoint = <&tagos_dsi0_out>;
+				};
+			};
+
+			port@1 {
+				reg = <1>;
+				tagos_bridge_out: endpoint {
+					data-lanes = <0 1>;
+					remote-endpoint = <&tagos_panel_in>;
+				};
+			};
+		};
+
+		aux-bus {
+			panel {
+				compatible = "edp-panel";
+				power-supply = <&tagos_lcd_vcc>;
+				backlight = <&tagos_backlight>;
+
+				port {
+					tagos_panel_in: endpoint {
+						remote-endpoint = <&tagos_bridge_out>;
+					};
+				};
+			};
+		};
+	};
+};
+
+&mipi_dcphy0 {
+	status = "okay";
+};
+
+&dsi0 {
+	status = "okay";
+
+	ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		port@1 {
+			reg = <1>;
+			tagos_dsi0_out: endpoint {
+				remote-endpoint = <&tagos_bridge_in>;
+			};
+		};
+	};
+};
+
+&dsi0_in_vp2 {
+	status = "okay";
+};
+
+&route_dsi0 {
+	status = "okay";
+	connect = <&vp2_out_dsi0>;
+};
+
+/* YX35 on DSI1 also wanted vp2: keep DSI1 off while the bridge is used. */
+&dsi1 {
+	status = "disabled";
+};
+
+&mipi_dcphy1 {
+	status = "disabled";
+};

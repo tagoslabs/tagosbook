@@ -1,0 +1,15 @@
+[Unit]
+Description=TagosBook keyboard (kbd-tp-v2 I2C 0x3C) -> uinput
+After=local-fs.target systemd-modules-load.service
+
+[Service]
+Type=simple
+ExecStartPre=-/sbin/modprobe uinput
+ExecStartPre=-/sbin/modprobe i2c-dev
+ExecStart=/usr/bin/python3 /opt/kbd-uinput/kbd_uinput.py
+Restart=always
+RestartSec=2
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target

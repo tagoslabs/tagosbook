@@ -1,0 +1,10 @@
+stm32g0xx.h	https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-g0/v1.4.5/Include/stm32g0xx.h
+stm32g0b1xx.h	https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-g0/v1.4.5/Include/stm32g0b1xx.h
+system_stm32g0xx.h	https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-g0/v1.4.5/Include/system_stm32g0xx.h
+core_cm0plus.h	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/core_cm0plus.h
+cmsis_version.h	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_version.h
+cmsis_compiler.h	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_compiler.h
+cmsis_gcc.h	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_gcc.h
+mpu_armv7.h	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/mpu_armv7.h
+ST-LICENSE.md	https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-g0/v1.4.5/LICENSE.md
+ARM-LICENSE.txt	https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/LICENSE.txt

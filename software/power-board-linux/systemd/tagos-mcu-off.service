@@ -1,0 +1,15 @@
+[Unit]
+Description=TagosBook MCU POWEROFF: drop SYS_EN/AUD_EN (kbd-tp J24) on halt
+DefaultDependencies=no
+Before=umount.target
+After=tagos_bat.service
+Conflicts=reboot.target kexec.target
+
+[Service]
+Type=oneshot
+Environment=TAGOS_PWR_FORCE=1
+ExecStart=/usr/local/sbin/tagos_pwr_stop.sh
+TimeoutStartSec=3
+
+[Install]
+WantedBy=poweroff.target halt.target

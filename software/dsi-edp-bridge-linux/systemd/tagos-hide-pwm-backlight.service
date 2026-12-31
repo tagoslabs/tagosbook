@@ -1,0 +1,13 @@
+[Unit]
+Description=Unbind leftover FriendlyELEC pwm-backlight (not N62)
+After=systemd-udevd.service
+Before=gdm.service
+ConditionPathExists=/sys/bus/platform/drivers/pwm-backlight/pwm-backlight
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'echo -n pwm-backlight > /sys/bus/platform/drivers/pwm-backlight/unbind'
+
+[Install]
+WantedBy=multi-user.target

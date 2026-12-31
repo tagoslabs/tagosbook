@@ -1,0 +1,6 @@
+# N62 brightness is tagos-backlight (PWM10 / CON22.10 / BL_PWM).
+# FriendlyELEC leftover pwm-backlight is PWM11 — GNOME seats it first and the
+# slider writes there. Do not udevadm trigger drm.
+SUBSYSTEM=="backlight", KERNEL=="pwm-backlight", TAG-="seat"
+ACTION=="add", SUBSYSTEM=="platform", KERNEL=="pwm-backlight", \
+  RUN+="/bin/sh -c 'echo -n pwm-backlight > /sys/bus/platform/drivers/pwm-backlight/unbind'"

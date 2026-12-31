@@ -18,12 +18,12 @@ This repo is the documentation hub for the project. Everything is collected here
 | Board | What it does | Files |
 |---|---|---|
 | DSI to eDP bridge | SN65DSI86 bridge for the 16" panel and backlight | [dsi-edp-bridge](https://github.com/tagoslabs/dsi-edp-bridge) |
-| Keyboard and touchpad controller | STM32G0, ThinkPad E16 keyboard and Framework touchpad over I2C | [OSHWLab project](https://oshwlab.com/tagoslabs/project_jfepxtgx) |
+| Keyboard and touchpad controller | STM32G0, ThinkPad E16 keyboard and Framework touchpad over I2C | [software/kbd-tp-linux](software/kbd-tp-linux) |
 | Power and BMS board | STM32G0B1 + BQ25756 + BQ76920, solar MPPT, USB-C PD in and out | [tagos-power-board](https://github.com/tagoslabs/tagos-power-board) |
 
 Schematics, PCB layouts, BOMs and FreeCAD case files: [OSHWLab project page](https://oshwlab.com/tagoslabs/project_jfepxtgx)
 
-Linux bring-up notes: [Linux_bringup](https://github.com/tagoslabs/Linux_bringup)
+Firmware, Linux drivers and device tree for all three boards: [software/](software/)
 
 ## Assembly & Bring-up
 1. Print the case parts from the FreeCAD files (I print in ABS and ASA on a QIDI Max4, filament shrinkage 99.3%).

@@ -1,0 +1,13 @@
+#!/bin/sh
+# systemd-shutdown: after filesystems are unmounted/ro. $1 = halt|poweroff|reboot|kexec
+# Last chance: Rockchip often gates ttyS6 before this. Primary: tagos_bat SIGTERM /
+# ExecStop while UART is still up (POWEROFF 8). Reboot keeps SYS_EN (v42).
+# OTA does not run this path.
+case "$1" in
+  poweroff|halt) ;;
+  *) exit 0 ;;
+esac
+[ -c /dev/ttyS6 ] || exit 0
+stty -F /dev/ttyS6 115200 raw -echo clocal cread cs8 -parenb -cstopb ignbrk -ixon -ixoff 2>/dev/null || true
+printf 'POWEROFF 2\n' > /dev/ttyS6 2>/dev/null || true
+exit 0
