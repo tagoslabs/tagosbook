@@ -39,5 +39,11 @@ Firmware, Linux drivers and device tree for all three boards: [software/](softwa
 - Working demo, solar test, bench test and teardown: https://youtu.be/zfzZ9QTfXzE
 - How the 3 boards work, block by block: https://youtu.be/JYrIBIDANk0
 
+## Sponsored by EasyEDA
+
+<a href="https://easyeda.com"><img src="docs/easyeda-logo.png" alt="EasyEDA" width="400"></a>
+
+All three custom boards were designed in EasyEDA Pro and manufactured by JLCPCB, with support from EasyEDA for the [EasyEDA Spark 2026](https://oshwlab.com/activities/easyeda-spark-2026) contest.
+
 ## License
 Hardware design: CC BY-NC-SA 4.0. You can study it and build one for yourself; commercial use or resale needs my permission.
