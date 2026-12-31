@@ -1,0 +1,1299 @@
+{
+  "columns_fpc": [
+    3,
+    4,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    30,
+    33
+  ],
+  "rows_fpc": [
+    25,
+    28,
+    29,
+    31,
+    32,
+    34,
+    35,
+    36
+  ],
+  "index_convention": "zero-based data row; header excluded; physical CSV line=index+2",
+  "source_sha256": {
+    "J1-stm32-all-36.csv": "26b31dd5b6ef2a2c28872c26e4c3de9b691d5ef0378b4756e1226ef2e1f98f29",
+    "keymap-stm32-105.csv": "0af451ab53e27635e803cc4b6030ae8e223e247c1528e509aafe25eaec956891"
+  },
+  "keys": [
+    {
+      "index": 0,
+      "csv_line": 2,
+      "name": "Esc",
+      "key": "KEY_ESC",
+      "fpc": [
+        25,
+        30
+      ],
+      "column_index": 16,
+      "row_bit": 0
+    },
+    {
+      "index": 1,
+      "csv_line": 3,
+      "name": "F1",
+      "key": "KEY_F1",
+      "fpc": [
+        24,
+        28
+      ],
+      "column_index": 13,
+      "row_bit": 1
+    },
+    {
+      "index": 2,
+      "csv_line": 4,
+      "name": "F2",
+      "key": "KEY_F2",
+      "fpc": [
+        26,
+        28
+      ],
+      "column_index": 14,
+      "row_bit": 1
+    },
+    {
+      "index": 3,
+      "csv_line": 5,
+      "name": "F3",
+      "key": "KEY_F3",
+      "fpc": [
+        26,
+        36
+      ],
+      "column_index": 14,
+      "row_bit": 7
+    },
+    {
+      "index": 4,
+      "csv_line": 6,
+      "name": "F4",
+      "key": "KEY_F4",
+      "fpc": [
+        25,
+        26
+      ],
+      "column_index": 14,
+      "row_bit": 0
+    },
+    {
+      "index": 5,
+      "csv_line": 7,
+      "name": "F5",
+      "key": "KEY_F5",
+      "fpc": [
+        14,
+        25
+      ],
+      "column_index": 3,
+      "row_bit": 0
+    },
+    {
+      "index": 6,
+      "csv_line": 8,
+      "name": "F6",
+      "key": "KEY_F6",
+      "fpc": [
+        20,
+        25
+      ],
+      "column_index": 9,
+      "row_bit": 0
+    },
+    {
+      "index": 7,
+      "csv_line": 9,
+      "name": "F7",
+      "key": "KEY_F7",
+      "fpc": [
+        22,
+        36
+      ],
+      "column_index": 11,
+      "row_bit": 7
+    },
+    {
+      "index": 8,
+      "csv_line": 10,
+      "name": "F8",
+      "key": "KEY_F8",
+      "fpc": [
+        22,
+        28
+      ],
+      "column_index": 11,
+      "row_bit": 1
+    },
+    {
+      "index": 9,
+      "csv_line": 11,
+      "name": "F9",
+      "key": "KEY_F9",
+      "fpc": [
+        14,
+        28
+      ],
+      "column_index": 3,
+      "row_bit": 1
+    },
+    {
+      "index": 10,
+      "csv_line": 12,
+      "name": "F10",
+      "key": "KEY_F10",
+      "fpc": [
+        14,
+        31
+      ],
+      "column_index": 3,
+      "row_bit": 3
+    },
+    {
+      "index": 11,
+      "csv_line": 13,
+      "name": "F11",
+      "key": "KEY_F11",
+      "fpc": [
+        15,
+        31
+      ],
+      "column_index": 4,
+      "row_bit": 3
+    },
+    {
+      "index": 12,
+      "csv_line": 14,
+      "name": "F12",
+      "key": "KEY_F12",
+      "fpc": [
+        17,
+        31
+      ],
+      "column_index": 6,
+      "row_bit": 3
+    },
+    {
+      "index": 13,
+      "csv_line": 15,
+      "name": "Tilde",
+      "key": "KEY_TILDE",
+      "fpc": [
+        28,
+        30
+      ],
+      "column_index": 16,
+      "row_bit": 1
+    },
+    {
+      "index": 14,
+      "csv_line": 16,
+      "name": "1",
+      "key": "KEY_1",
+      "fpc": [
+        30,
+        31
+      ],
+      "column_index": 16,
+      "row_bit": 3
+    },
+    {
+      "index": 15,
+      "csv_line": 17,
+      "name": "2",
+      "key": "KEY_2",
+      "fpc": [
+        24,
+        31
+      ],
+      "column_index": 13,
+      "row_bit": 3
+    },
+    {
+      "index": 16,
+      "csv_line": 18,
+      "name": "3",
+      "key": "KEY_3",
+      "fpc": [
+        31,
+        26
+      ],
+      "column_index": 14,
+      "row_bit": 3
+    },
+    {
+      "index": 17,
+      "csv_line": 19,
+      "name": "4",
+      "key": "KEY_4",
+      "fpc": [
+        23,
+        31
+      ],
+      "column_index": 12,
+      "row_bit": 3
+    },
+    {
+      "index": 18,
+      "csv_line": 20,
+      "name": "5",
+      "key": "KEY_5",
+      "fpc": [
+        23,
+        28
+      ],
+      "column_index": 12,
+      "row_bit": 1
+    },
+    {
+      "index": 19,
+      "csv_line": 21,
+      "name": "6",
+      "key": "KEY_6",
+      "fpc": [
+        27,
+        28
+      ],
+      "column_index": 15,
+      "row_bit": 1
+    },
+    {
+      "index": 20,
+      "csv_line": 22,
+      "name": "7",
+      "key": "KEY_7",
+      "fpc": [
+        27,
+        31
+      ],
+      "column_index": 15,
+      "row_bit": 3
+    },
+    {
+      "index": 21,
+      "csv_line": 23,
+      "name": "8",
+      "key": "KEY_8",
+      "fpc": [
+        31,
+        20
+      ],
+      "column_index": 9,
+      "row_bit": 3
+    },
+    {
+      "index": 22,
+      "csv_line": 24,
+      "name": "9",
+      "key": "KEY_9",
+      "fpc": [
+        22,
+        31
+      ],
+      "column_index": 11,
+      "row_bit": 3
+    },
+    {
+      "index": 23,
+      "csv_line": 25,
+      "name": "0",
+      "key": "KEY_0",
+      "fpc": [
+        31,
+        21
+      ],
+      "column_index": 10,
+      "row_bit": 3
+    },
+    {
+      "index": 24,
+      "csv_line": 26,
+      "name": "Minus",
+      "key": "KEY_MINUS",
+      "fpc": [
+        21,
+        28
+      ],
+      "column_index": 10,
+      "row_bit": 1
+    },
+    {
+      "index": 25,
+      "csv_line": 27,
+      "name": "Equal",
+      "key": "KEY_EQUAL",
+      "fpc": [
+        20,
+        28
+      ],
+      "column_index": 9,
+      "row_bit": 1
+    },
+    {
+      "index": 26,
+      "csv_line": 28,
+      "name": "Backspace",
+      "key": "KEY_BACKSPACE",
+      "fpc": [
+        14,
+        36
+      ],
+      "column_index": 3,
+      "row_bit": 7
+    },
+    {
+      "index": 27,
+      "csv_line": 29,
+      "name": "Tab",
+      "key": "KEY_TAB",
+      "fpc": [
+        30,
+        36
+      ],
+      "column_index": 16,
+      "row_bit": 7
+    },
+    {
+      "index": 28,
+      "csv_line": 30,
+      "name": "Q",
+      "key": "KEY_Q",
+      "fpc": [
+        29,
+        30
+      ],
+      "column_index": 16,
+      "row_bit": 2
+    },
+    {
+      "index": 29,
+      "csv_line": 31,
+      "name": "W",
+      "key": "KEY_W",
+      "fpc": [
+        24,
+        29
+      ],
+      "column_index": 13,
+      "row_bit": 2
+    },
+    {
+      "index": 30,
+      "csv_line": 32,
+      "name": "E",
+      "key": "KEY_E",
+      "fpc": [
+        26,
+        29
+      ],
+      "column_index": 14,
+      "row_bit": 2
+    },
+    {
+      "index": 31,
+      "csv_line": 33,
+      "name": "R",
+      "key": "KEY_R",
+      "fpc": [
+        23,
+        29
+      ],
+      "column_index": 12,
+      "row_bit": 2
+    },
+    {
+      "index": 32,
+      "csv_line": 34,
+      "name": "T",
+      "key": "KEY_T",
+      "fpc": [
+        23,
+        36
+      ],
+      "column_index": 12,
+      "row_bit": 7
+    },
+    {
+      "index": 33,
+      "csv_line": 35,
+      "name": "Y",
+      "key": "KEY_Y",
+      "fpc": [
+        27,
+        36
+      ],
+      "column_index": 15,
+      "row_bit": 7
+    },
+    {
+      "index": 34,
+      "csv_line": 36,
+      "name": "U",
+      "key": "KEY_U",
+      "fpc": [
+        27,
+        29
+      ],
+      "column_index": 15,
+      "row_bit": 2
+    },
+    {
+      "index": 35,
+      "csv_line": 37,
+      "name": "I",
+      "key": "KEY_I",
+      "fpc": [
+        20,
+        29
+      ],
+      "column_index": 9,
+      "row_bit": 2
+    },
+    {
+      "index": 36,
+      "csv_line": 38,
+      "name": "O",
+      "key": "KEY_O",
+      "fpc": [
+        22,
+        29
+      ],
+      "column_index": 11,
+      "row_bit": 2
+    },
+    {
+      "index": 37,
+      "csv_line": 39,
+      "name": "P",
+      "key": "KEY_P",
+      "fpc": [
+        29,
+        21
+      ],
+      "column_index": 10,
+      "row_bit": 2
+    },
+    {
+      "index": 38,
+      "csv_line": 40,
+      "name": "LeftBracket",
+      "key": "KEY_LEFT_BRACE",
+      "fpc": [
+        21,
+        36
+      ],
+      "column_index": 10,
+      "row_bit": 7
+    },
+    {
+      "index": 39,
+      "csv_line": 41,
+      "name": "RightBracket",
+      "key": "KEY_RIGHT_BRACE",
+      "fpc": [
+        20,
+        36
+      ],
+      "column_index": 9,
+      "row_bit": 7
+    },
+    {
+      "index": 40,
+      "csv_line": 42,
+      "name": "Backslash",
+      "key": "KEY_BACKSLASH",
+      "fpc": [
+        14,
+        32
+      ],
+      "column_index": 3,
+      "row_bit": 4
+    },
+    {
+      "index": 41,
+      "csv_line": 43,
+      "name": "CapsLock",
+      "key": "KEY_CAPS_LOCK",
+      "fpc": [
+        24,
+        36
+      ],
+      "column_index": 13,
+      "row_bit": 7
+    },
+    {
+      "index": 42,
+      "csv_line": 44,
+      "name": "A",
+      "key": "KEY_A",
+      "fpc": [
+        32,
+        30
+      ],
+      "column_index": 16,
+      "row_bit": 4
+    },
+    {
+      "index": 43,
+      "csv_line": 45,
+      "name": "S",
+      "key": "KEY_S",
+      "fpc": [
+        24,
+        32
+      ],
+      "column_index": 13,
+      "row_bit": 4
+    },
+    {
+      "index": 44,
+      "csv_line": 46,
+      "name": "D",
+      "key": "KEY_D",
+      "fpc": [
+        26,
+        32
+      ],
+      "column_index": 14,
+      "row_bit": 4
+    },
+    {
+      "index": 45,
+      "csv_line": 47,
+      "name": "F",
+      "key": "KEY_F",
+      "fpc": [
+        23,
+        32
+      ],
+      "column_index": 12,
+      "row_bit": 4
+    },
+    {
+      "index": 46,
+      "csv_line": 48,
+      "name": "G",
+      "key": "KEY_G",
+      "fpc": [
+        23,
+        25
+      ],
+      "column_index": 12,
+      "row_bit": 0
+    },
+    {
+      "index": 47,
+      "csv_line": 49,
+      "name": "H",
+      "key": "KEY_H",
+      "fpc": [
+        25,
+        27
+      ],
+      "column_index": 15,
+      "row_bit": 0
+    },
+    {
+      "index": 48,
+      "csv_line": 50,
+      "name": "J",
+      "key": "KEY_J",
+      "fpc": [
+        27,
+        32
+      ],
+      "column_index": 15,
+      "row_bit": 4
+    },
+    {
+      "index": 49,
+      "csv_line": 51,
+      "name": "K",
+      "key": "KEY_K",
+      "fpc": [
+        20,
+        32
+      ],
+      "column_index": 9,
+      "row_bit": 4
+    },
+    {
+      "index": 50,
+      "csv_line": 52,
+      "name": "L",
+      "key": "KEY_L",
+      "fpc": [
+        32,
+        22
+      ],
+      "column_index": 11,
+      "row_bit": 4
+    },
+    {
+      "index": 51,
+      "csv_line": 53,
+      "name": "Semicolon",
+      "key": "KEY_SEMICOLON",
+      "fpc": [
+        21,
+        32
+      ],
+      "column_index": 10,
+      "row_bit": 4
+    },
+    {
+      "index": 52,
+      "csv_line": 54,
+      "name": "Quote",
+      "key": "KEY_QUOTE",
+      "fpc": [
+        21,
+        25
+      ],
+      "column_index": 10,
+      "row_bit": 0
+    },
+    {
+      "index": 53,
+      "csv_line": 55,
+      "name": "Enter",
+      "key": "KEY_ENTER",
+      "fpc": [
+        14,
+        34
+      ],
+      "column_index": 3,
+      "row_bit": 5
+    },
+    {
+      "index": 54,
+      "csv_line": 56,
+      "name": "LeftShift",
+      "key": "MODIFIERKEY_LEFT_SHIFT",
+      "fpc": [
+        33,
+        36
+      ],
+      "column_index": 17,
+      "row_bit": 7
+    },
+    {
+      "index": 55,
+      "csv_line": 57,
+      "name": "Z",
+      "key": "KEY_Z",
+      "fpc": [
+        30,
+        34
+      ],
+      "column_index": 16,
+      "row_bit": 5
+    },
+    {
+      "index": 56,
+      "csv_line": 58,
+      "name": "X",
+      "key": "KEY_X",
+      "fpc": [
+        24,
+        34
+      ],
+      "column_index": 13,
+      "row_bit": 5
+    },
+    {
+      "index": 57,
+      "csv_line": 59,
+      "name": "C",
+      "key": "KEY_C",
+      "fpc": [
+        34,
+        26
+      ],
+      "column_index": 14,
+      "row_bit": 5
+    },
+    {
+      "index": 58,
+      "csv_line": 60,
+      "name": "V",
+      "key": "KEY_V",
+      "fpc": [
+        23,
+        34
+      ],
+      "column_index": 12,
+      "row_bit": 5
+    },
+    {
+      "index": 59,
+      "csv_line": 61,
+      "name": "B",
+      "key": "KEY_B",
+      "fpc": [
+        23,
+        35
+      ],
+      "column_index": 12,
+      "row_bit": 6
+    },
+    {
+      "index": 60,
+      "csv_line": 62,
+      "name": "N",
+      "key": "KEY_N",
+      "fpc": [
+        27,
+        35
+      ],
+      "column_index": 15,
+      "row_bit": 6
+    },
+    {
+      "index": 61,
+      "csv_line": 63,
+      "name": "M",
+      "key": "KEY_M",
+      "fpc": [
+        27,
+        34
+      ],
+      "column_index": 15,
+      "row_bit": 5
+    },
+    {
+      "index": 62,
+      "csv_line": 64,
+      "name": "Comma",
+      "key": "KEY_COMMA",
+      "fpc": [
+        20,
+        34
+      ],
+      "column_index": 9,
+      "row_bit": 5
+    },
+    {
+      "index": 63,
+      "csv_line": 65,
+      "name": "Period",
+      "key": "KEY_PERIOD",
+      "fpc": [
+        34,
+        22
+      ],
+      "column_index": 11,
+      "row_bit": 5
+    },
+    {
+      "index": 64,
+      "csv_line": 66,
+      "name": "Slash",
+      "key": "KEY_SLASH",
+      "fpc": [
+        21,
+        35
+      ],
+      "column_index": 10,
+      "row_bit": 6
+    },
+    {
+      "index": 65,
+      "csv_line": 67,
+      "name": "RightShift",
+      "key": "MODIFIERKEY_RIGHT_SHIFT",
+      "fpc": [
+        33,
+        34
+      ],
+      "column_index": 17,
+      "row_bit": 5
+    },
+    {
+      "index": 66,
+      "csv_line": 68,
+      "name": "Fn (swapped: was LeftCtrl)",
+      "key": "MODIFIERKEY_FN",
+      "fpc": [
+        19,
+        28
+      ],
+      "column_index": 8,
+      "row_bit": 1
+    },
+    {
+      "index": 67,
+      "csv_line": 69,
+      "name": "LeftCtrl (swapped: corner key, was Fn)",
+      "key": "MODIFIERKEY_LEFT_CTRL",
+      "fpc": [
+        8,
+        7
+      ],
+      "column_index": 255,
+      "row_bit": 0
+    },
+    {
+      "index": 68,
+      "csv_line": 70,
+      "name": "Windows",
+      "key": "MODIFIERKEY_GUI",
+      "fpc": [
+        17,
+        36
+      ],
+      "column_index": 6,
+      "row_bit": 7
+    },
+    {
+      "index": 69,
+      "csv_line": 71,
+      "name": "LeftAlt",
+      "key": "MODIFIERKEY_LEFT_ALT",
+      "fpc": [
+        18,
+        25
+      ],
+      "column_index": 7,
+      "row_bit": 0
+    },
+    {
+      "index": 70,
+      "csv_line": 72,
+      "name": "Space",
+      "key": "KEY_SPACE",
+      "fpc": [
+        14,
+        35
+      ],
+      "column_index": 3,
+      "row_bit": 6
+    },
+    {
+      "index": 71,
+      "csv_line": 73,
+      "name": "RightAlt",
+      "key": "MODIFIERKEY_RIGHT_ALT",
+      "fpc": [
+        18,
+        35
+      ],
+      "column_index": 7,
+      "row_bit": 6
+    },
+    {
+      "index": 72,
+      "csv_line": 74,
+      "name": "RightCtrl",
+      "key": "MODIFIERKEY_RIGHT_CTRL",
+      "fpc": [
+        19,
+        34
+      ],
+      "column_index": 8,
+      "row_bit": 5
+    },
+    {
+      "index": 73,
+      "csv_line": 75,
+      "name": "Left",
+      "key": "KEY_LEFT",
+      "fpc": [
+        16,
+        35
+      ],
+      "column_index": 5,
+      "row_bit": 6
+    },
+    {
+      "index": 74,
+      "csv_line": 76,
+      "name": "Down",
+      "key": "KEY_DOWN",
+      "fpc": [
+        15,
+        35
+      ],
+      "column_index": 4,
+      "row_bit": 6
+    },
+    {
+      "index": 75,
+      "csv_line": 77,
+      "name": "Up",
+      "key": "KEY_UP",
+      "fpc": [
+        16,
+        25
+      ],
+      "column_index": 5,
+      "row_bit": 0
+    },
+    {
+      "index": 76,
+      "csv_line": 78,
+      "name": "Right",
+      "key": "KEY_RIGHT",
+      "fpc": [
+        17,
+        35
+      ],
+      "column_index": 6,
+      "row_bit": 6
+    },
+    {
+      "index": 77,
+      "csv_line": 79,
+      "name": "Insert",
+      "key": "KEY_INSERT",
+      "fpc": [
+        17,
+        28
+      ],
+      "column_index": 6,
+      "row_bit": 1
+    },
+    {
+      "index": 78,
+      "csv_line": 80,
+      "name": "Delete",
+      "key": "KEY_DELETE",
+      "fpc": [
+        15,
+        28
+      ],
+      "column_index": 4,
+      "row_bit": 1
+    },
+    {
+      "index": 79,
+      "csv_line": 81,
+      "name": "Home",
+      "key": "KEY_HOME",
+      "fpc": [
+        16,
+        28
+      ],
+      "column_index": 5,
+      "row_bit": 1
+    },
+    {
+      "index": 80,
+      "csv_line": 82,
+      "name": "End",
+      "key": "KEY_END",
+      "fpc": [
+        31,
+        16
+      ],
+      "column_index": 5,
+      "row_bit": 3
+    },
+    {
+      "index": 81,
+      "csv_line": 83,
+      "name": "PageUp",
+      "key": "KEY_PAGE_UP",
+      "fpc": [
+        13,
+        28
+      ],
+      "column_index": 2,
+      "row_bit": 1
+    },
+    {
+      "index": 82,
+      "csv_line": 84,
+      "name": "PageDown",
+      "key": "KEY_PAGE_DOWN",
+      "fpc": [
+        31,
+        13
+      ],
+      "column_index": 2,
+      "row_bit": 3
+    },
+    {
+      "index": 83,
+      "csv_line": 85,
+      "name": "NumLock",
+      "key": "KEY_NUM_LOCK",
+      "fpc": [
+        25,
+        4
+      ],
+      "column_index": 1,
+      "row_bit": 0
+    },
+    {
+      "index": 84,
+      "csv_line": 86,
+      "name": "NumpadSlash",
+      "key": "KEYPAD_SLASH",
+      "fpc": [
+        4,
+        36
+      ],
+      "column_index": 1,
+      "row_bit": 7
+    },
+    {
+      "index": 85,
+      "csv_line": 87,
+      "name": "NumpadAsterisk",
+      "key": "KEYPAD_ASTERIX",
+      "fpc": [
+        4,
+        29
+      ],
+      "column_index": 1,
+      "row_bit": 2
+    },
+    {
+      "index": 86,
+      "csv_line": 88,
+      "name": "NumpadMinus",
+      "key": "KEYPAD_MINUS",
+      "fpc": [
+        28,
+        4
+      ],
+      "column_index": 1,
+      "row_bit": 1
+    },
+    {
+      "index": 87,
+      "csv_line": 89,
+      "name": "Numpad7",
+      "key": "KEYPAD_7",
+      "fpc": [
+        32,
+        4
+      ],
+      "column_index": 1,
+      "row_bit": 4
+    },
+    {
+      "index": 88,
+      "csv_line": 90,
+      "name": "Numpad8",
+      "key": "KEYPAD_8",
+      "fpc": [
+        4,
+        31
+      ],
+      "column_index": 1,
+      "row_bit": 3
+    },
+    {
+      "index": 89,
+      "csv_line": 91,
+      "name": "Numpad9",
+      "key": "KEYPAD_9",
+      "fpc": [
+        4,
+        34
+      ],
+      "column_index": 1,
+      "row_bit": 5
+    },
+    {
+      "index": 90,
+      "csv_line": 92,
+      "name": "NumpadPlus",
+      "key": "KEYPAD_PLUS",
+      "fpc": [
+        4,
+        35
+      ],
+      "column_index": 1,
+      "row_bit": 6
+    },
+    {
+      "index": 91,
+      "csv_line": 93,
+      "name": "Numpad4",
+      "key": "KEYPAD_4",
+      "fpc": [
+        3,
+        25
+      ],
+      "column_index": 0,
+      "row_bit": 0
+    },
+    {
+      "index": 92,
+      "csv_line": 94,
+      "name": "Numpad5",
+      "key": "KEYPAD_5",
+      "fpc": [
+        3,
+        36
+      ],
+      "column_index": 0,
+      "row_bit": 7
+    },
+    {
+      "index": 93,
+      "csv_line": 95,
+      "name": "Numpad6",
+      "key": "KEYPAD_6",
+      "fpc": [
+        3,
+        29
+      ],
+      "column_index": 0,
+      "row_bit": 2
+    },
+    {
+      "index": 94,
+      "csv_line": 96,
+      "name": "Numpad1",
+      "key": "KEYPAD_1",
+      "fpc": [
+        3,
+        28
+      ],
+      "column_index": 0,
+      "row_bit": 1
+    },
+    {
+      "index": 95,
+      "csv_line": 97,
+      "name": "Numpad2",
+      "key": "KEYPAD_2",
+      "fpc": [
+        3,
+        32
+      ],
+      "column_index": 0,
+      "row_bit": 4
+    },
+    {
+      "index": 96,
+      "csv_line": 98,
+      "name": "Numpad3",
+      "key": "KEYPAD_3",
+      "fpc": [
+        31,
+        3
+      ],
+      "column_index": 0,
+      "row_bit": 3
+    },
+    {
+      "index": 97,
+      "csv_line": 99,
+      "name": "Numpad0",
+      "key": "KEYPAD_0",
+      "fpc": [
+        35,
+        3
+      ],
+      "column_index": 0,
+      "row_bit": 6
+    },
+    {
+      "index": 98,
+      "csv_line": 100,
+      "name": "NumpadDot",
+      "key": "KEYPAD_PERIOD",
+      "fpc": [
+        17,
+        29
+      ],
+      "column_index": 6,
+      "row_bit": 2
+    },
+    {
+      "index": 99,
+      "csv_line": 101,
+      "name": "NumpadEnter",
+      "key": "KEYPAD_ENTER",
+      "fpc": [
+        3,
+        34
+      ],
+      "column_index": 0,
+      "row_bit": 5
+    },
+    {
+      "index": 100,
+      "csv_line": 102,
+      "name": "Copilot",
+      "key": "KEY_MENU",
+      "fpc": [
+        31,
+        18
+      ],
+      "column_index": 7,
+      "row_bit": 3
+    },
+    {
+      "index": 101,
+      "csv_line": 103,
+      "name": "Numpad '=' (Fn: Calculator)",
+      "key": "KEY_NP_CALC_EQ",
+      "fpc": [
+        16,
+        36
+      ],
+      "column_index": 5,
+      "row_bit": 7
+    },
+    {
+      "index": 102,
+      "csv_line": 104,
+      "name": "NumpadOpenParen",
+      "key": "KEY_9",
+      "fpc": [
+        16,
+        29
+      ],
+      "column_index": 5,
+      "row_bit": 2
+    },
+    {
+      "index": 103,
+      "csv_line": 105,
+      "name": "NumpadCloseParen",
+      "key": "KEY_0",
+      "fpc": [
+        13,
+        36
+      ],
+      "column_index": 2,
+      "row_bit": 7
+    },
+    {
+      "index": 104,
+      "csv_line": 106,
+      "name": "NumpadMoonBackspace (Fn: Sleep)",
+      "key": "KEY_NP_MOON_BS",
+      "fpc": [
+        13,
+        29
+      ],
+      "column_index": 2,
+      "row_bit": 2
+    }
+  ]
+}
