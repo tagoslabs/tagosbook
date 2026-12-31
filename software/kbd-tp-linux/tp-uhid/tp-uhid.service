@@ -1,0 +1,11 @@
+[Unit]
+Description=TagosBook Touchpad I2C-to-UHID daemon
+After=local-fs.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/tp-uhid/tp_uhid.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

@@ -1,5 +1,8 @@
 # TagosBook — Firmware, Linux Drivers & Device Tree
 
+> **Latest version and updates:** https://github.com/tagoslabs/tagosbook
+> Firmware updates, fixes and any extra files will be published there first.
+
 This archive contains the embedded firmware, Linux kernel/userspace drivers, and Device Tree overlays for the **TagosBook** open-hardware ARM64 laptop (NanoPi M6 / RK3588S + 3 custom PCBs).
 
 > **Note on Power Board Firmware Status:**
@@ -19,12 +22,14 @@ This archive contains the embedded firmware, Linux kernel/userspace drivers, and
    - `systemd/` — Graceful Linux shutdown hook (`tagos-mcu-off.service`)
 
 3. **`dsi-edp-bridge-linux/`** — DSI-to-eDP Display Bridge (SN65DSI86) Linux configuration
-   - `rk3588-nanopi6-m6-sn65dsi86.dtsi` — RK3588 Device Tree source for 4-lane MIPI-DSI to 16" 2560×1600 eDP panel
+   - `rk3588-nanopi6-m6-sn65dsi86.dtsi` — RK3588 Device Tree source for 4-lane MIPI-DSI to 16" 1920×1200 eDP panel
    - `udev/` & `systemd/` — Backlight permission rules and PWM backlight cleanup service
 
-4. **`kbd-tp-linux/`** — Unified Keyboard & Touchpad Board Linux userspace drivers
-   - `kbd-uinput/` — TCA8418 I2C keyboard matrix daemon (`kbd_uinput.py`, `keymap.json`, `kbd-uinput.service`, unit tests)
-   - `tp-uhid/` — I2C-HID touchpad userspace bridge (`tp_uhid.py`)
+4. **`kbd-tp-firmware/`** — STM32G0 firmware for the Keyboard & Touchpad Board (`kbd-i2c`): `main.c`, build script, I2C protocol, tests and prebuilt `kbd-i2c.bin`
+
+5. **`kbd-tp-linux/`** — Unified Keyboard & Touchpad Board Linux userspace drivers
+   - `kbd-uinput/` — Keyboard daemon for the STM32G0 board at I2C 0x3C (`kbd_uinput.py`, `keymap.json`, `kbd-uinput.service`, unit tests)
+   - `tp-uhid/` — I2C-HID touchpad userspace bridge (`tp_uhid.py`, `tp-uhid.service`)
 
 ## Building Power Board Firmware
 
