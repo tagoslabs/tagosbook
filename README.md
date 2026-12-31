@@ -21,12 +21,14 @@ This repo is the documentation hub for the project. Everything is collected here
 | Keyboard and touchpad controller | STM32G0, ThinkPad E16 keyboard and Framework touchpad over I2C | [software/kbd-tp-linux](software/kbd-tp-linux) |
 | Power and BMS board | STM32G0B1 + BQ25756 + BQ76920, solar MPPT, USB-C PD in and out | [tagos-power-board](https://github.com/tagoslabs/tagos-power-board) |
 
-Schematics, PCB layouts, BOMs and FreeCAD case files: [OSHWLab project page](https://oshwlab.com/tagoslabs/project_jfepxtgx)
+FreeCAD case file: [case/TagosBook.FCStd](case/TagosBook.FCStd)
+
+Schematics, PCB layouts and BOMs (auto-synced from EasyEDA Pro, always the latest version): [OSHWLab project page](https://oshwlab.com/tagoslabs/project_jfepxtgx)
 
 Firmware, Linux drivers and device tree for all three boards: [software/](software/)
 
 ## Assembly & Bring-up
-1. Print the case parts from the FreeCAD files (I print in ABS and ASA on a QIDI Max4, filament shrinkage 99.3%).
+1. Print the case parts from the FreeCAD file in [case/](case/) (I print in ABS and ASA on a QIDI Max4, filament shrinkage 99.3%).
 2. Order the three boards from JLCPCB using the EasyEDA Pro files and BOMs from the OSHWLab project.
 3. Display bridge: connect it to the NanoPi M6 DSI0 connector with the 30-pin FFC, and the panel with the eDP cable. LED1 lights only when the panel cable is inserted the right way. Check the 3.3 V, 1.8 V and 1.2 V rails on the test points with a multimeter before connecting the panel. Then enable the bridge in the Linux device tree (files: [dsi-edp-bridge](https://github.com/tagoslabs/dsi-edp-bridge)).
 4. Keyboard and touchpad board: connect the ThinkPad E16 keyboard FFC and the Framework touchpad, then wire the board to the NanoPi 30-pin GPIO header (I2C, interrupt, power from the power board 5 V rail). Install the kbd-uinput and tp-uhid services.
